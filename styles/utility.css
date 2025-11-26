@@ -6,15 +6,19 @@
   padding-block: var(--py-lg);
 }
 
-.px-xl {
-  padding-inline: var(--px-xl);
+.py-xl {
+  padding-block: var(--py-xl);
+}
+
+.px-lg {
+  padding-inline: var(--px-lg);
 }
 
 .container {
   --max-width: 375px;
   width: min(var(--max-width), 100% - var(--px-lg) * 2);
   margin-inline: auto;
-  /*border: solid violet;*/
+  /* border: solid violet; */
 }
 
 .desktop-only {
@@ -52,8 +56,8 @@
   }
 
   .desktop-only {
-  display: initial;
-}
+    display: initial;
+  }
 
   .even-columns {
     grid-auto-flow: column;
